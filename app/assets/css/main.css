@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+body {
+  /* @apply bg-amber-50; */
+}
+
+h1 {
+  font-family: 'Newsreader', serif;
+  /* font-weight: 600; */
+  font-size: 15vw;
+  letter-spacing: 1vw;
+  text-align: center;
+  font-style: italic;
+  padding: 10px 0;
+  padding-bottom: 0px;
+  line-height: 15vw;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 1000;
+  border-bottom: 1px solid black;
+}

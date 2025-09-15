@@ -1,0 +1,9 @@
+- [ ] login
+  - [ ] make accounts
+    - [ ] prof pics
+    - [ ] name
+    - [ ] bio lol
+- [ ] comments
+  - [ ] table
+- [ ] check mobile
+- [ ] host
